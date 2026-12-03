@@ -1,0 +1,45 @@
+[과제] SF 데일리 만화 #111 3페이지 이미지 생성 — 앰브로스 비어스 단편 "저주받은 것 (The Damned Thing, 1893)" 각색. 촛불 하나 켜진 통나무 오두막(죽은 사냥꾼 모건의 집)에서 열리는 밤의 검시 회의 — 시트 아래 시신, 평결은 '산 사자'로 가는 중. 증인 하커의 증언이 사건을 되살린다: 해 뜨기 전 귀리밭에서 귀리가 꺾여 눌린 채 다시 일어서지 못하는 '선'이 다가왔고, 모건은 두 총구를 쏘았으며, 보이지 않는 무언가에 붙들린 그는 소리도 없이 죽었다. 배심원은 간질이라 부르고 검시관은 모건의 일기를 증거에서 빼지만 — 일기만이 진실을 말한다: 눈이 보지 못하는 색이 있다. 저 저주받은 것은, 그런 색이다.
+
+[대본] /data/data/com.termux/files/home/tmp/sf-daily/.work/ep111-script.json 을 먼저 읽어라. 페이지별 6칸(2열x3행) 구성, 칸별 scene/narr/dialog/sfx/echo/silence 가 정확히 정의되어 있다. characters·props 객체에 외형이 정의되어 있다. 대본의 모든 한글 문구를 글자 하나까지 그대로 렌더해야 한다.
+
+[생성 방법 — 반드시 준수]
+1. codex 내장 image_gen 도구로 각 페이지를 1장씩 생성한다 (총 3회 호출). API 키 호출이 아닌 내장 image_gen 도구다.
+2. 생성 순서: page-01 → page-02 → page-03. page-02 생성 전에 방금 저장한 page-01 이미지 파일을 열어 인물 외형·색조를 확인하고 page-02 프롬프트에 문자로 상세 기술해 동일 캐릭터가 유지되게 한다(직전 페이지 참조 체인). page-03도 동일하게 page-02 참조.
+3. 출력: PNG, 세로 1024x1536 (2:3), 각 페이지는 6칸 만화 그리드(2열 x 3행), 칸 사이 깨끗한 흰색 거터. 칸 크기 리듬: 대본 size 지정대로 — big 칸(1칸·7칸·8칸·10칸·17칸)은 행 높이를 크게, small 칸(11칸·14칸)은 작게, 18칸(splash)은 만화 전체의 스플래시 정점으로 가장 크게.
+4. 스타일 블록(매 페이지 프롬프트 첫머리 고정): bright casual webtoon style, vivid pastel colors (sky blue, cream, coral, mint), soft bold linework, rounded friendly character design, expressive exaggerated faces, flat colors, cheerful bright lighting, clean readable composition. 팔레트는 끝까지 밝게 유지 — 공포는 색이 아니라 구도·표정·일그러진 수평선으로 전달한다. 오두막 내부 칸(1~4·13~15칸)=따뜻한 촛불 주황+크림, 귀리밭 칸(5~12칸)=민트색 아침 하늘+황금빛 귀리, 일기 회상 칸(16~17칸)=노란 촛불빛 세피아, 18칸=새벽 청민트 안개+오두막 안 주황 잔불.
+
+[말풍선 B안 — 한글 직접 렌더 규칙]
+1. 한국어 말풍선·내레이션 박스를 이미지 생성에 직접 포함한다. 한글은 반드시 선명하고 정확하게 렌더 — 깨진 글자·외계문자·오탈자 금지.
+2. 일반 대사 = 흰 둥근 풍선 + 검은 외곽선, 꼬리는 화자의 입 방향. 9칸 모건의 절규 = 톱니 모양 풍선. 풍선은 칸의 빈 공간(하늘·단색 배경·바닥)에 배치하고 인물 얼굴·액션을 절대 가리지 않는다.
+3. 내레이션 = 칸 상단에 붙은 반투명 사각 박스. 풍선당 최대 2줄, 풍선 면적은 칸의 4분의 1 이하. 18칸의 echo 문구는 칸 하단 여백에 작은 반투명 박스.
+4. 무음 칸(11칸)에는 텍스트를 일절 넣지 않는다. 5칸의 sfx(으르렁…)는 개 곁 빈 곳에 작은 효과음 글자로, 8칸의 sfx(쾅—! 쾅—!)은 굵은 효과음 글자로 칸의 빈 하늘에.
+5. 16칸의 일기 페이지와 14칸의 평결 종이·17칸의 일기 마지막 줄은 읽을 수 있는 글자를 직접 그리지 않는다(흐릿한 잉크 획 정도) — 모든 문구는 말풍선·내레이션 박스로만 렌더한다.
+6. 대본 문구의 대시(—)·말줄임(…)·느낌표·물음표를 그대로 살려 리듬을 유지한다.
+
+[캐릭터 외형 — 참조 체인용]
+휴 모건: 마흔대 초반의 야윈 사냥꾼, 구릿빛 그을린 주름진 긴 얼굴, 회갈색 짧은 머리와 텁수럽은 턱수염, 깊이 팬 회색 눈, 낡은 갈색 사냥 재킷·벨벳 사냥모자·흰 셔츠의 헐렁한 넥타이. 5~11칸.
+윌리엄 하커: 스물일곱 도시 신사 기자, 단정히 빗어 넘긴 검은 머리, 각진 진지한 얼굴, 짙은 갈색 눈, 먼지 묻은 검은 정장·흰 와이셔츠, 들춰 쓴 회색 모자. 2~15칸(오두막과 귀리밭 모두).
+검시관: 마흔대 후반, 다부진 코의 단호한 얼굴, 짙은 갈색 콧수염, 약간 허름한 검은 외투, 책상 위 낡은 중절모. 1~4칸·13~15칸.
+배심원장: 예순의 큰 키, 텁수럽게 긴 흰 수염과 굵은 회색 눈썹, 회색 작업 셔츠와 멜빵 바지, 밀짚모자. 13~14칸.
+배심원 여섯: 중년~노년의 농부·벌목꾼, 갈색·감색 작업복과 제각각의 모자. 오두막 칸 배경.
+개: 갈색 아일랜드 세터(긴 귀·부드러운 털). 5칸, 16칸 일기 인셋.
+
+[소도구 일관성] 가죽 일기(닳은 갈색 장정, 표지에 글자 없음 — 1칸 검시관 손, 15칸 주머니, 16~17칸 펼친 페이지), 우지 양초(노란 불꽃·연기 실 — 1~4칸, 16~17칸, 18칸 다 타 들어가는 초토), 흰 시트와 시신의 팔 윤곽(1칸·18칸 동일 탁자), 산탄총(5칸 어깨, 8칸 발사, 10칸 귀리 위), 황금빛 야생 귀리(5칸 바다처럼 평화롭게 → 7칸 한 줄로 꺾여 눌린 선 → 11칸 밟힌 흔적 → 18칸 창밖 새벽 안개 속 다시 눌리는 선 — 환형), 통나무벽 창구멍(1칸 칠흑, 18칸 새벽빛·같은 구도).
+
+[연출] 인접 칸 카메라는 대본 angle 지정대로 섞는다(와이드/클로즈업/부감/로우앵글/오버숄더). 보이지 않는 것은 절대 형체로 그리지 않는다 — 오직 눌린 귀리의 선(7칸), 찢겨 갈라진 연기(8칸), 반쯤 지워진 몸(10칸), 사라진 별(16칸 인셋)로만 존재를 암시한다. 모건의 죽음 순간은 10칸과 11칸 사이(칸 밖)에서 일어난다 — 10칸은 요동치는 순간, 11칸은 조용해진 결과. 9칸의 모건 절규 풍선은 칸 밖 프레임에서 꼬리가 들어온다. 11칸은 무음 칸 — 대사·내레이션·효과음 없이 그림만. 18칸은 환형: 1칸과 같은 오두막 실내 구도에서 촛불이 다 타 있고 창밖이 새벽으로 바뀌어 있다.
+
+[출력 파일 — 정확한 경로에 저장]
+- /data/data/com.termux/files/home/tmp/sf-daily/.work/ep111-p1.png
+- /data/data/com.termux/files/home/tmp/sf-daily/.work/ep111-p2.png
+- /data/data/com.termux/files/home/tmp/sf-daily/.work/ep111-p3.png
+디렉터리가 없으면 생성하라.
+
+[검증 및 보고]
+1. 각 PNG 생성 후 파일 크기가 300KB 이상인지 확인하라. 미달이면 해당 페이지를 1회 재생성.
+2. 각 페이지 생성 직후, 생성된 이미지 파일을 열어 한글 텍스트가 대본과 글자 하나까지 일치하는지 자체 확인하고, 깨진 한글·오탈자가 있으면 해당 페이지만 재생성하라(최대 2회).
+3. 최종 보고: 각 페이지별 생성 성공/실패, 파일 크기, 한글 검증 결과(각 페이지 PASS/FAIL)를 명확히 출력하라. 예산 소진으로 일부 페이지가 실패하면 성공한 페이지까지만 남기고 무엇이 실패했는지 정확히 보고하라.
+2026-12-03T03:39:09.441973Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://openai.canva.com/.well-known/oauth-protected-resource/mcp\", error=\"invalid_token\", error_description=\"Missing or invalid access token\"" })
+warning: Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.
+  user (/data/data/com.termux/files/home/.codex/config.toml): `sandbox` is ignored.
+warning: Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.
+  user (/data/data/com.termux/files/home/.codex/config.toml): `sandbox` is ignored.
