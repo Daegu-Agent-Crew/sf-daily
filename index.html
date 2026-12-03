@@ -196,4 +196,30 @@ document.getElementById("rfSend").onclick=function(){
 };
 })();
 </script>
+<div id="ideaBox" style="max-width:720px;margin:18px auto;padding:16px;background:#0d1637;border-radius:14px;font-family:sans-serif;border:1px dashed #7dd3fc">
+<div style="color:#7dd3fc;font-weight:bold;font-size:.95rem"> 다음 SF 만화 소재, 익명으로 던져주세요</div>
+<div style="color:#8fa3e0;font-size:.8rem;margin:4px 0 8px">채택되면 다음 화로 만들어 드립니다. 한 줄이면 충분합니다 — 익명 OK.</div>
+<input id="ibTitle" maxlength="120" placeholder="예: 달에 혼자 남겨진 정비 로봇 / 시간을 파는 시장 / 문자로만 존재하는 외계인" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid #2a3a7e;background:#16224e;color:#e8ecff;font-family:inherit">
+<input id="ibTrap" style="display:none" tabindex="-1" autocomplete="off">
+<button id="ibSend" style="background:#7dd3fc;border:0;border-radius:8px;padding:9px 16px;font-weight:bold;cursor:pointer;margin-top:6px">소재 보내기</button>
+<span id="ibMsg" style="color:#8fa3e0;font-size:.8rem;margin-left:8px"></span>
+</div>
+<script>
+(function(){
+var WH="https://discord.com/api/webhooks/1577629803870158852/8yHm26Ro3Yb6Or4_CxziK_lGpbQ4eVmwb-N7FP9X3jkrQNHcHlpVt49fEbM_JUvm8Hs0";
+document.getElementById("ibSend").onclick=function(){
+ var t=document.getElementById("ibTitle").value.trim();
+ var tr=document.getElementById("ibTrap").value;
+ var m=document.getElementById("ibMsg");
+ var last=parseInt(localStorage.getItem("ibLast")||"0",10);
+ if(tr){m.textContent="전송 실패";return;}
+ if(!t){m.textContent="한 줄이라도 써주세요";return;}
+ if(Date.now()-last<300000){m.textContent="잠시 후 다시 시도해주세요";return;}
+ m.textContent="전송 중…";
+ fetch(WH,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({content:"[게시판 신규 글] [sf-daily 소재 제안] "+t+" / 작성자: 익명 독자"})})
+  .then(function(r){if(r.ok){localStorage.setItem("ibLast",String(Date.now()));m.textContent="접수! 채택되면 다음 화로 발행됩니다.";document.getElementById("ibTitle").value="";}else{m.textContent="전송 실패 ("+r.status+")";}})
+  .catch(function(){m.textContent="네트워크 오류";});
+};
+})();
+</script>
 </body></html>
