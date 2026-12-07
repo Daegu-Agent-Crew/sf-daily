@@ -1,3 +1,10 @@
 # 생성 로그 (게시판 Gemini 제안 반영 2026-12-02)
 codex-*.log
 prompt-*.txt
+
+# 루트 로그·임시 파일 정리 (2026-12-08 정비 체크리스트)
+.work/
+analyze-prompt.txt
+codex-analyze.log
+codex-check*.log
+codex-ep*.log
