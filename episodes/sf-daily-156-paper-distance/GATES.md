@@ -4,4 +4,4 @@
 - [x] 말풍선 B안 한글 선명·얼굴/액션 회피·2줄 이하
 - [x] 첫/끝 항로도·4→5칸 거터·접힌 공간/정거장 식별
 - [x] page-01.png, scroll.png 정상 이미지·index 구조 보존
-- [ ] push 후 raw scroll.png HTTP 200 확인
+- [x] push 후 raw scroll.png HTTP 200 확인
