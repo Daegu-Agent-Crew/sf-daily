@@ -4,4 +4,4 @@
 - [x] 2×3 여섯 칸, 3→4 거터 기절, 5칸 무음, 첫/끝 난초·찻잔 환형 시각 확인 (L3)
 - [x] 한글 대사 7개 판독·화자 꼬리·풍선 2줄 이하·얼굴/액션 비가림 시각 확인 (L3)
 - [x] page-01.png·scroll.png 크기/픽셀 정합, README·index.html #150 갱신
-- [ ] 푸시 후 공개 raw scroll.png HTTP 200 확인
+- [x] 푸시 후 공개 raw scroll.png HTTP 200·image/png·2,965,120바이트 확인
