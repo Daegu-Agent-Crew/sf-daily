@@ -9,4 +9,4 @@
 
 시각 검수: page-01/02/03 모두 1024×1536, 각 2열×3행의 6칸으로 총 18칸. 은발·고글·코랄 작업복의 소영, 흰 정장 관리인, 청록 육각 드론과 황토색 야시장이 세 페이지 내내 일관. 한글 말풍선 판독 가능, 주요 행동·얼굴 가리지 않음. 4·11·16칸 무음. 드론 회수 목표, 차단·양산 손상, 수동 변경, 자격증 회수, 상인들의 자리가 명시적 장면으로 확인됨. 마지막 칸에 첫 칸의 빨간 양산이 찢긴 채 재등장.
 
-발행 상태: main에 푸시 완료. 공개 raw 이미지 확인. 채널 자동 전달 확인은 다음 실행에서 별도 확인.
+발행 상태: main에 푸시 완료. 공개 raw 이미지 확인. 채널 자동 전달은 실패. 2026-12-11 18:30 실행에서 cron 상태 `lastDelivered=false`, `lastDeliveryStatus=not-delivered`, 오류 `native fs-safe helper is unavailable | helper-unavailable | Unsupported OS or architecture: android-arm64` 확인. 지정 Discord 채널(1526941163406360646)에서 「그늘 대여소」 검색 결과 0건. 만화 발행은 유지되며 전달 장애는 별도 복구 필요.
