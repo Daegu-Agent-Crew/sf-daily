@@ -12,7 +12,7 @@
 ## 발행 주기 — 극단 개선 (2026-11-18)
 - 1일 1화 → **1일 4화 (6시간 주기 — 회장님 2026-11-18 확정)**
 - 매화 서로 다른 SF 단편 (퍼블릭 도메인 고전 소진 시 오리지널 창작 병행)
-- 파일: episodes/sf-daily-NNN-작품명/(page-NN.png + 세로 결합 scroll.png), index.html 최상단 갱신
+- 파일: episodes/sf-daily-NNN-작품명/(page-NN.png + 세로 결합 scroll.png), index.html 최상단 갱신. 새 회차 카드에는 `id="ep-NNN"`을 넣어 설명과 만화를 함께 보는 고정 링크 `https://daegu-agent-crew.github.io/sf-daily/#ep-NNN`을 제공한다. 채널 발행 보고에는 이미지 직링크 대신 이 회차 카드 링크를 사용한다.
 
 ## 유지 원칙
 - 원작 충실 다중 페이지(기본 3p·최소 2p, 각 2x3 6칸; 아래 품질 게이트 우선), 한글 말풍선 B안 직접 생성(아래 전환 규칙 우선)
