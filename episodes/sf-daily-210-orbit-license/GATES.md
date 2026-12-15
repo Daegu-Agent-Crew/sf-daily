@@ -5,5 +5,5 @@
 - [x] #195 기준 화풍 대조
 - [x] 최종 page-01~03.png 및 scroll.png
 - [x] README·index 카드 갱신 및 로컬 구조 검사
-- [ ] 커밋·푸시
-- [ ] 공개 카드 HTTP 200·id·설명·이미지, raw PNG HTTP 200 검증
+- [x] 커밋·푸시 (5c6514f)
+- [x] 공개 카드 HTTP 200·id·설명·이미지, 게시 이미지·raw PNG HTTP 200 검증

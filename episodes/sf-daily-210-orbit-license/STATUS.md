@@ -2,6 +2,8 @@
 
 2026-12-15. 3페이지 PNG 생성 및 view_image 검사를 완료했다. 생성·수정은 전부 Codex 내장 image_gen으로 수행했다. 그림 스크립트·외부 API·후조판은 사용하지 않았다. 초안을 최종 page-01~03.png로 복사하고 1024×4608 scroll.png를 만들었다. 최종 발행 게이트는 GATES.md 참조.
 
+발행: 5c6514f 커밋을 main에 푸시했고 GitHub Pages 빌드·배포가 성공했다. 공개 https://daegu-agent-crew.github.io/sf-daily/#ep-210 의 HTTP 200 및 ep-210 ID·줄거리 설명·scroll 이미지 경로를 확인했다. 게시 이미지와 GitHub raw PNG도 각각 HTTP 200·PNG 헤더를 확인했다.
+
 ## 저장된 초안
 - page-01-draft.png — 1024×1536 PNG, 1~6칸.
 - page-02-draft.png — 1024×1536 PNG, 7~12칸. 오씨의 땋은 머리 위치와 나래의 목도리 크기 수정본.
