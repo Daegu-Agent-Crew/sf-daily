@@ -66,3 +66,9 @@ bright casual webtoon style, vivid pastel colors (sky blue, cream, coral, mint),
 - 3페이지·18칸, 모든 한국어 말풍선, 인물·소품 연속성, 열쇠를 반납하는 대가와 마지막 무음 여운을 페이지별 L3 시각 확인. 기록한 경미한 명도·조명 연속성 차이는 줄거리와 판독성을 해치지 않아 발행 가능으로 판정.
 - 발행본 page-01.png~page-03.png는 검수한 draft와 동일한 파일로 확정. scroll.png는 세 페이지를 위→아래로 결합(1024×4608).
 - README 및 index.html에 회차 카드 id="ep-214"와 설명, 이미지 참조를 추가. 공개 HTTP·채널 전달 확인은 푸시 후 별도 기록.
+
+## 공개 검증 — 2026-12-16
+- 발행 커밋 e9da500, Pages 배포 run 49584299853 성공.
+- https://daegu-agent-crew.github.io/sf-daily/#ep-214 공개 HTML HTTP 200; `id="ep-214"`, 작품 설명, `scroll.png` 이미지 참조 확인.
+- 공개 `scroll.png` HTTP 200, `image/png`, 8,184,470 bytes. 공개 `page-01.png` HTTP 200, `image/png`, 2,726,015 bytes.
+- 채널 전달은 발행 보고 시 별도 확인 대상이며 이 문서에는 전송 확인을 기록하지 않음.
