@@ -90,3 +90,5 @@ Created three separate portrait PNG pages with Codex's built-in image_gen. Each 
 ### 발행
 
 2026-12-15 22:30 실행: 세 페이지 L3 시각 확인 후 발행본(page-01~03.png, scroll.png) 확정. 경미한 연속성 한계는 위에 기록. index 카드 #ep-213 및 README 갱신. 공개 배포와 HTTP 검증은 푸시 후 별도 확인.
+
+공개 검증: Pages 배포 run 49555654323 성공. https://daegu-agent-crew.github.io/sf-daily/#ep-213 의 공개 HTML HTTP 200 및 ep-213 id·설명·scroll 이미지 참조 확인. 공개 scroll PNG와 raw PNG 모두 HTTP 200, image/png, 8,426,877 bytes. 회차 카드 링크를 발행 보고에 사용.
