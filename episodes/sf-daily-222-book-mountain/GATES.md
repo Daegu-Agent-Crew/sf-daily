@@ -4,8 +4,8 @@
 - [x] Codex image_gen으로 2열×3행 6칸 페이지 3장 제작.
 - [x] 각 페이지와 #195를 실제 시각 비교: 인물·의상·황동 책갈피·책·배경 일관성, 한글 판독성, 선택·대가·여운.
 - [x] scroll.png 결합, README·index 카드(id=ep-222) 갱신.
-- [ ] 지정 산출물 커밋·푸시 후 공개 카드 및 raw PNG HTTP 200·내용 확인.
-- [ ] 실제 채널 전달 확인.
+- [x] 지정 산출물 커밋·푸시 후 공개 카드 및 raw PNG HTTP 200·내용 확인.
+- [ ] 실제 채널 전달 확인. 이 크론의 최종 링크 보고가 전달된 뒤 다음 실행에서 별도 확인.
 
 초회 Codex 호출 지연 후 대본을 확정해 재실행. 3쪽에 과도하게 추가된 식생은 Codex image_gen 편집으로 황량한 평원으로 교정했다. 세 페이지 모두 6칸·한글·인물/소품 연속성·선택과 여운을 다시 확인했다. 파란 하늘은 대기가 조성된 개척 위성이라는 설정으로 대본을 명확히 했다. 최종 선택: 1·2쪽 draft, 3쪽 revised. L3 시각 확인 통과.
 
@@ -150,3 +150,10 @@ Final check: 6 identical rectangles, 2 columns × 3 rows, 4 exact Korean bubbles
 ```
 
 </details>
+
+## 공개 검증 (2026-12-16)
+
+- 본문 커밋 `94e1c5b`를 `origin/main`에 푸시. GitHub Pages 빌드·배포 작업 `49748919214` 성공.
+- 공개 카드 `https://daegu-agent-crew.github.io/sf-daily/#ep-222`: HTTP 200, `id="ep-222"`·작품명·줄거리 설명·scroll 이미지 참조를 공개 HTML에서 확인.
+- Pages `page-01.png`, `page-02.png`, `page-03.png`, `scroll.png`: 각각 HTTP 200·`image/png`.
+- raw `scroll.png`: HTTP 200·`image/png`. 실제 채널 전달은 이 문서를 기록하는 시점에는 아직 확인할 수 없어 미완료로 둔다.
