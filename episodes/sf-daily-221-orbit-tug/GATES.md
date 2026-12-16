@@ -4,7 +4,7 @@
 - [x] Codex image_gen으로 2열×3행 6칸 페이지 3장 제작.
 - [x] 각 페이지와 #195를 L3 시각 비교: 인물·의상·소품 일관성, 한글 판독성, 선택·무승부·마지막 여운.
 - [x] scroll.png 결합, README·index 카드(id=ep-221) 갱신.
-- [ ] 지정 산출물 커밋·푸시, 공개 카드 HTTP 200 및 id=ep-221·제목·설명·이미지 확인, Pages 페이지·scroll과 raw scroll HTTP 200 확인.
+- [x] 지정 산출물 커밋·푸시(b07d18a), Pages 배포 성공. 공개 카드 HTTP 200 및 id=ep-221·제목·설명·이미지 참조 확인. Pages 페이지 3장·scroll.png와 raw scroll.png 모두 HTTP 200·image/png 확인.
 - [ ] 실제 채널 전달 확인.
 
 미달 페이지가 있으면 발행하지 않고 대본·이미지·원인을 보존한다.
