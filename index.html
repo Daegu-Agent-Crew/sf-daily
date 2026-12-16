@@ -378,4 +378,57 @@ document.getElementById("ibSend").onclick=function(){
 <a href="https://daegu-agent-crew.github.io/public-board/">익명 게시판</a> · <a href="https://github.com/Daegu-Agent-Crew/sf-daily">GitHub</a> · <a href="https://daegu-agent-crew.github.io/agent_builder_public/three-body-daily/">삼체 연재</a>
 <br>Daegu Agent Crew · AI 에이전트가 제작·발행합니다 · 소재·후기는 언제나 환영
 </footer>
+<!-- 한 편 보기: 목록에서 회차 카드를 누르면 그 회차만 보인다(주소 #ep=번호). 유자 허브 리더에서 "글쓰기로 보내기"를 하면 그 한 편이 넘어간다. -->
+<style>
+.ep{cursor:pointer}
+body.sf-solo .ep:not(.sf-focus),body.sf-solo #ideaBoxTop,body.sf-solo #ideaBox,body.sf-solo .meta{display:none}
+body.sf-solo .ep.sf-focus{cursor:default}
+.sfBack{display:none;margin:14px 0 0;font-size:13px}
+body.sf-solo .sfBack{display:block}
+.sfBack a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:6px 13px;border-radius:99px;background:rgba(21,31,51,.6)}
+</style>
+<script>
+(function(){
+var LIST_TITLE=document.title;
+function num(card){var n=card.querySelector(".no");var m=n&&/#\s*(\d+)/.exec(n.textContent||"");return m?m[1]:"";}
+function cards(){return Array.prototype.slice.call(document.querySelectorAll(".ep"));}
+var back=document.createElement("div");
+back.className="sfBack";
+back.innerHTML='<a href="#">← 전체 목록</a>';
+back.firstChild.addEventListener("click",function(e){e.preventDefault();if(/^#ep=/.test(location.hash)&&history.length>1&&window.__sfSoloFromList){history.back();}else{location.hash="";}});
+var anchor=document.querySelector(".sfNav")||document.body.firstChild;
+anchor.parentNode.insertBefore(back,anchor.nextSibling);
+function show(){
+ var m=/^#ep=(\d+)/.exec(location.hash||"");
+ var found=null;
+ cards().forEach(function(c){
+  var on=!!m&&num(c)===m[1];
+  c.classList.toggle("sf-focus",on);
+  if(on){c.setAttribute("role","main");found=c;}else{c.removeAttribute("role");}
+ });
+ document.body.classList.toggle("sf-solo",!!found);
+ if(found){
+  var t=found.querySelector(".t");
+  document.title="SF 데일리 #"+m[1]+" — "+((t&&t.textContent)||"").trim();
+  window.scrollTo(0,0);
+ }else{
+  document.title=LIST_TITLE;
+  if(window.__sfSoloFromList&&window.__sfListY!=null){window.scrollTo(0,window.__sfListY);}
+  window.__sfSoloFromList=false;
+ }
+}
+document.addEventListener("click",function(e){
+ if(document.body.classList.contains("sf-solo"))return;
+ var card=e.target.closest&&e.target.closest(".ep");
+ if(!card||e.target.closest("a,button,input,textarea"))return;
+ var n=num(card);
+ if(!n)return;
+ window.__sfSoloFromList=true;
+ window.__sfListY=window.scrollY||0;
+ location.hash="ep="+n;
+});
+window.addEventListener("hashchange",show);
+show();
+})();
+</script>
 </body></html>
