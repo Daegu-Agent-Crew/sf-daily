@@ -6,11 +6,11 @@
 - [x] 2쪽 L3: 6칸, 책자 낙하의 거터·선택·모형 다리 손상.
 - [x] 3쪽 L3: 6칸, 크기 복귀·대가·황동 펀치 여운.
 - [x] 3쪽 총 18칸과 일관성 재검수, page-01~03.png·scroll.png 완성.
-- [ ] README·index 카드 갱신, 커밋·푸시.
-- [ ] 공개 카드 HTTP 200과 id·설명·이미지, raw PNG HTTP 200 확인.
+- [x] README·index 카드 갱신, 커밋·푸시.
+- [x] 공개 카드 HTTP 200과 id·설명·이미지, raw PNG HTTP 200 확인.
 - [ ] 실제 채널 전달 확인.
 
-현재 상태: 3쪽 18칸 이미지 완성·검수, README·index 초안 갱신. 아직 미발행.
+현재 상태: 3쪽 18칸 이미지 완성·검수 및 #229 발행 완료. 채널 수신 여부만 미확인.
 
 시각 참조: `episodes/sf-daily-195-tachypomp/page-01.png`를 Codex 내장 image_gen의 세 차례 생성 호출 모두에 실제 경로로 첨부했다. 2쪽에는 확정 `page-01.png`, 3쪽에는 확정 `page-02.png`도 첨부했다.
 
@@ -21,3 +21,5 @@
 3쪽 L3: `page-03.png` 1024×1536을 직접 열어 검수. 정확히 6칸. 모래시계 종료 직전, 분기기와 노란 고리의 협업, 문 통과로 손바닥 크기에서 성인 탑승 크기로 되돌아온 객차, 안전하게 내리는 승객 셋, 아이가 돌려주는 다리 조각이 보인다. 18칸은 대사 없이 황동 펀치와 별 모양 구멍 난 차표·수리하는 두 사람으로 환형 마무리. 한글 풍선 판독 가능, 인물·열차·모형 다리·돔의 2D 선화/셀 채색이 #195 및 앞쪽과 같은 시리즈로 보인다.
 
 합본: `page-01.png`~`page-03.png` 각 1024×1536, `scroll.png` 1024×4608. 3쪽 18칸. 텍스트 없는 6·12·18칸, 선택의 대가인 금 간 다리, 귀환 후 수리와 첫 칸의 황동 펀치 재등장을 확인했다.
+
+발행 증거: 커밋 `376ad05e4f836107c280e2a743296b12a4cbf3db` 원격 main 푸시. [Pages 배포 실행](https://github.com/Daegu-Agent-Crew/sf-daily/actions/runs/49934311328) 성공. `https://daegu-agent-crew.github.io/sf-daily/` HTTP 200 본문에서 `id="ep-229"`, 제목·줄거리, `sf-daily-229-small-train/scroll.png` 이미지 참조를 확인했다. Pages 및 raw 합본 URL 모두 HTTP 200, `image/png`, 8,413,067바이트, PNG 헤더를 확인했다. 회차 카드 URL: https://daegu-agent-crew.github.io/sf-daily/#ep-229. 이 기록 시점에서 채널 실제 수신은 확인할 수 없어 미완료로 남긴다.
