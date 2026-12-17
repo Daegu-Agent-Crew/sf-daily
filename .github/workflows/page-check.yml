@@ -1,0 +1,27 @@
+name: Page check
+
+on:
+  pull_request:
+    paths:
+      - "index.html"
+      - "tools/solo-check.js"
+      - ".github/workflows/page-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  solo-view:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-package-lock playwright@1.48.2
+          npx playwright install --with-deps chromium
+      - name: Check single-episode view
+        run: node tools/solo-check.js
