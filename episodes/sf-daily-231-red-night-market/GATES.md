@@ -8,7 +8,7 @@
 - [x] #195와 1~3쪽 나란히 시각 대조, 회차 내 의상·장터·소도구 일관성 확인.
 - [x] `page-01.png`~`page-03.png`, `scroll.png` 완성.
 - [x] README·index 카드 2~3문장 줄거리 및 `id="ep-231"` 반영.
-- [ ] 커밋·푸시, 공개 카드·이미지 HTTP 200 및 카드 id·설명·이미지 확인.
+- [x] 커밋·푸시, 공개 카드·이미지 HTTP 200 및 카드 id·설명·이미지 확인.
 - [ ] 실제 채널 전달 확인.
 
 3쪽·18칸의 생성·L3 검수 및 로컬 카드 작성 완료. 공개 검증 전 발행 완료로 판정하지 않는다.
@@ -49,3 +49,10 @@
 - #195 실제 `episodes/sf-daily-195-tachypomp/page-01.png`와 1~3쪽을 직접 열어 확인. 사람 중심 얼굴 비례·둥근 눈·굵은 선화·셀 채색 계열 유지. 장터 천막·과일·망원경도 같은 2D 매체이며 사진 질감 없음.
 - 1~3쪽 각 1024×1536, 2열×3행 6칸; 합본 1024×4608. 대사 및 무음 칸·붉은 실의 처음/끝 소도구 연결 확인. 이솔의 곱슬머리·안경·산호 조끼, 라미의 흰머리·민트 작업복, 황혼 하늘과 빨간 등이 이어진다.
 - 실제 그림에 근거한 줄거리 3문장을 README와 첫 카드에 동일하게 입력, `id="ep-231"`와 합본 이미지 참조 확인. `git diff --check` 및 로컬 카드·PNG 치수 검사 통과.
+
+## 공개 검증 — 2026-12-17
+
+- 본편 커밋 `aae004fef1fa4461b83992830e1de155251a13d1` 원격 main 반영. [Pages 배포](https://github.com/Daegu-Agent-Crew/sf-daily/actions/runs/49972921291) 성공.
+- 공개 `https://daegu-agent-crew.github.io/sf-daily/` HTTP 200. 본문 첫 카드 `id="ep-231"`, 실제 작품 설명 3문장과 `episodes/sf-daily-231-red-night-market/scroll.png` 이미지 참조 확인.
+- Pages 합본 PNG 및 GitHub raw 합본 PNG 각각 HTTP 200, `image/png`, 7,317,338바이트. 공개 카드 URL: https://daegu-agent-crew.github.io/sf-daily/#ep-231.
+- 채널 전달은 최종 보고 후 별도 확인 필요.
