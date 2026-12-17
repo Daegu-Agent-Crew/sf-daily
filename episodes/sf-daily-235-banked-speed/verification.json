@@ -1,0 +1,35 @@
+{
+  "page_dimensions": {
+    "page-01.png": [
+      1024,
+      1536
+    ],
+    "page-02.png": [
+      1024,
+      1536
+    ],
+    "page-03.png": [
+      1024,
+      1536
+    ]
+  },
+  "scroll_dimensions": [
+    1024,
+    4608
+  ],
+  "scroll_page_pixels_exact": true,
+  "summary": {
+    "chars_including_spaces_linebreaks_excluding_final_newline": 755,
+    "chars_excluding_all_linebreaks": 749,
+    "sentences": 12,
+    "paragraphs": 4
+  },
+  "protected_files_changed": [],
+  "protected_files_checked": 14,
+  "file_sha256": {
+    "page-01.png": "6721d527b709e9efb9f1163806576bac3759501a0fe22116322253b1767f45ae",
+    "page-02.png": "d87fbd25c1285127364497aa7ec609fa4a90295f13b57838d80c0d9a218730c5",
+    "page-03.png": "14b2acf957f1b38a2adba0fab6933abb5496c230c259315bede26d83dd6e6970",
+    "scroll.png": "96b35044e0a360fe2798dacc8b0ec146b9a970f282a0c2b832804890114e2ebd"
+  }
+}

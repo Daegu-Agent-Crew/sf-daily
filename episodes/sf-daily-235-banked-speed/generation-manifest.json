@@ -1,0 +1,50 @@
+{
+  "generator": "Codex built-in image_gen",
+  "style_reference": "episodes/sf-daily-195-tachypomp/page-01.png",
+  "calls": [
+    {
+      "id": 1,
+      "prompt": "PROMPT-01.txt",
+      "references": [
+        "episodes/sf-daily-195-tachypomp/page-01.png"
+      ],
+      "output": "page-01-initial.png",
+      "decision": "수정: 2칸의 출발 위치를 언덕 아래로 명확화"
+    },
+    {
+      "id": 2,
+      "prompt": "PROMPT-01-repair.txt",
+      "references": [
+        "episodes/sf-daily-195-tachypomp/page-01.png",
+        "episodes/sf-daily-235-banked-speed/page-01-initial.png"
+      ],
+      "output": "page-01.png",
+      "decision": "실제 시각 확인 후 확정"
+    },
+    {
+      "id": 3,
+      "prompt": "PROMPT-02.txt",
+      "references": [
+        "episodes/sf-daily-195-tachypomp/page-01.png",
+        "episodes/sf-daily-235-banked-speed/page-01.png"
+      ],
+      "output": "page-02.png",
+      "decision": "실제 시각 확인 후 확정"
+    },
+    {
+      "id": 4,
+      "prompt": "PROMPT-03.txt",
+      "references": [
+        "episodes/sf-daily-195-tachypomp/page-01.png",
+        "episodes/sf-daily-235-banked-speed/page-02.png"
+      ],
+      "output": "page-03.png",
+      "decision": "실제 시각 확인 후 확정"
+    }
+  ],
+  "composition": {
+    "scroll": "page-01.png + page-02.png + page-03.png, 무변형 순서대로 세로 연결",
+    "qa-style-comparison.png": "왼쪽부터 #195, 새 #235 1·2·3쪽, 검수용 50% 축소 나란히 배치",
+    "artwork_or_text_postprocessing": false
+  }
+}
