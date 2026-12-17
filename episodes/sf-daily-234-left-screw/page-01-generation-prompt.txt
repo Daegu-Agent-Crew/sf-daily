@@ -1,0 +1,31 @@
+bright casual webtoon style, vivid pastel colors (sky blue, cream, coral, mint), soft bold linework, rounded friendly character design, expressive exaggerated faces, flat colors, cheerful bright lighting, clean readable composition.
+
+Use case: illustration-story.
+Generate ONE completely new Korean comic page for SF Daily #234, page 01, as a vertical PNG, exactly 1024 x 1536 pixels. EXACTLY SIX rectangular panels in a regular TWO-COLUMN by THREE-ROW grid. Equal panel sizes, thin bold black panel borders, narrow clean white gutters, slim outer margin. Read left to right, top to bottom. No inset panels, no merged panels, no title/header/footer, no page numbers.
+
+MANDATORY VISUAL STYLE REFERENCE: the supplied and just-viewed six-panel SF Daily #195 image (episodes/sf-daily-195-tachypomp/page-01.png). It is a STYLE REFERENCE ONLY, NOT AN EDIT TARGET. Create new characters and a new greenhouse story while matching that image's human proportions, expressive anatomically human faces, thick hand-drawn 2D contours, clothing folds, flat/cel coloring, and richly hand-drawn backgrounds. Keep the same people-centered illustrated comic series feel. Do not copy its Victorian people, clothing, library, or dialogue. Every leaf, tomato, frost mark, metal part, and background must be drawn with the same visible outlines and flat cel shadows as the people. No glossy 3D, no photographic greenhouse or plants, no photorealism, no lens blur, no bokeh, no toy texture, no mascot humans, no chibi bodies, no dark noir. Light and cheerful even when the characters are worried.
+
+Characters, consistent in all their appearances:
+Dongbaek: HUMAN man in his 40s, short curly dark hair, round expressive mature face, orange mechanic coveralls, ordinary adult human body proportions as in reference, expressive eyebrows and face.
+Ran: HUMAN woman in her 60s, visibly mature friendly face, braided white hair, mint gardening apron over cream work clothes, ordinary adult human proportions.
+Setting: bright tomato greenhouse inside a rotating space station, cream structural ribs, mint and pale sky blue metal, hand-drawn green tomato vines and coral-red tomatoes. A hinged metal THERMAL COVER above the plants has sprung open because of a loose screw. The metal cover is inside the greenhouse; the room remains pressurized, no broken glass or open airlock. A red rectangular metal toolbox with a handle is a recurring prop. Maintain continuity of this cover and its hinge.
+
+All speech must be generated directly in the image, in clear black Korean lettering inside small white rounded balloons with black outlines and tails toward the speaker. At most TWO lines per balloon; no balloon larger than one quarter of its panel. Place balloons in clear background areas, never over faces, hands, screws, or key actions. There are exactly FIVE speech balloons on the entire page, one in each of panels 1–5. Use ONLY the exact dialogue specified below. No captions, sound effects, decorative lettering, English letters, labels, numerals, signatures, or watermarks. A left-pointing arrow on the hinge in panel 4 is a simple pictorial symbol, not text.
+
+PANEL 1 — TOP LEFT. Dynamic close view at an oblique angle: the thermal-cover hinge in the foreground has just lost a screw; the single loose metal screw visibly spins through the air with small hand-drawn motion arcs. Just behind it, Dongbaek holds the red toolbox and recoils with a startled, exaggerated human expression, looking directly at the airborne screw. Show his face and orange coveralls clearly. Balloon from Dongbaek, exact text: "또 풀렸어!"
+
+PANEL 2 — TOP RIGHT. Wider greenhouse establishing view, distinctly different angle: the large metal thermal cover hangs open above tomato vines; white hand-drawn frost starts on the green leaves. Ran leans toward the plant and cups or shields its leaves with her hands, worried and urgent. Her white braid and mint apron are clearly visible. Bright cream greenhouse structure recedes behind her. Balloon from Ran, exact text in two lines:
+"덮개가 열리면
+얼어요!"
+
+PANEL 3 — MIDDLE LEFT. Extreme close-up looking down at Dongbaek's hands and the hinge, orange sleeves visible. He tries a replacement ordinary screw of the same diameter, turning a screwdriver CLOCKWISE; the screw spins without engaging and its shaft remains visibly unseated. Small curved pictorial movement marks indicate turning. His hands, screwdriver tip, screw and hinge are unobscured and clearly readable. One small off-panel-speaker balloon from Dongbaek at the top edge, exact text: "왜 안 물리지?"
+
+PANEL 4 — MIDDLE RIGHT. Medium two-shot at a low three-quarter angle: Ran points with one finger to a simple LEFT-POINTING curved arrow engraved inside the open cover hinge, explaining the reverse thread. Dongbaek stands beside her with screwdriver in hand, leaning in and listening with a surprised puzzled expression. The arrow and pointing finger must be visible below and away from the balloon. One balloon from Ran, exact text in two lines:
+"왼나사예요.
+반대로 조여요."
+
+PANEL 5 — BOTTOM LEFT. Long shot into the greenhouse maintenance storeroom, high oblique viewpoint: Dongbaek searches shelves of small open hardware bins. Several bins visibly contain rows of ordinary screws, while one matching bin is obviously completely empty; Dongbaek looks into that empty bin with a disappointed expressive face and slumped shoulders. No labels or text on any bin or shelf. One balloon from Dongbaek, exact text: "남은 게 없네."
+
+PANEL 6 — BOTTOM RIGHT. COMPLETELY SILENT: no balloon and no text. Quiet plant-height close-up of a red tomato and its green calyx; drawn white frost visibly spreads from the leaf toward the tomato's stem. The open metal thermal cover and its gap are visible behind the plant. Through the space under the leaves, the SAME red toolbox rests on the greenhouse floor, easy to recognize. Everything remains a bright outlined 2D illustration, no photographic frost or vegetation. End on this small worsening problem. Do not fix the cover yet and do not introduce any later-page action.
+
+Final check: exactly 2 columns x 3 rows; five exact Korean balloons, silent sixth panel; human man in orange and elderly human woman with a white braid and mint apron; varied close, wide, hands, two-shot, long and detail views; all elements share the reference's hand-drawn 2D comic style.

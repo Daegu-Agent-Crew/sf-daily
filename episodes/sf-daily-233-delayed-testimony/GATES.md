@@ -5,9 +5,9 @@
 - [x] 1·2·3쪽 각각 정확히 2열×3행 6칸, 한글 대사 판독·인물/배경 일관성·선택/대가·마지막 여운 L3 시각 검수.
 - [x] 최종 페이지와 scroll.png 저장, README/index 동일한 7문장·459자 설명 및 `ep-233` 카드 확인.
 - [x] 커밋·푸시 후 공개 카드·설명·이미지 및 raw PNG HTTP 200 확인.
-- [ ] 실제 채널 전달 확인.
+- [x] 실제 채널 전달 확인.
 
-현재 상태: 1·2·3쪽 최종본과 합본, README·index 카드의 로컬·공개 검증 완료. 채널 전달만 별도 확인 전.
+현재 상태: 1·2·3쪽 최종본과 합본, README·index 카드의 로컬·공개 검증 및 채널 전달 완료.
 
 ## 1쪽 초안 검수 — 2026-12-17
 - 파일: `page-01-draft.png` (1024×1536 PNG). Codex 내장 image_gen 사용.
@@ -46,4 +46,7 @@
 - 본편 커밋 `c1a2caec3533ee1d1553360366e3612f18daceca` 원격 main 푸시. [Pages 배포](https://github.com/Daegu-Agent-Crew/sf-daily/actions/runs/49987808324) 성공.
 - 공개 페이지 HTTP 200, `id="ep-233"` 1개, 459자 설명 정확 일치, 최신 #233, 합본 이미지 참조 확인.
 - Pages 세 페이지와 합본, GitHub raw 합본 모두 HTTP 200·`image/png`·PNG 시그니처 확인. 합본 6,388,753바이트.
-- 카드 URL: https://daegu-agent-crew.github.io/sf-daily/#ep-233. 채널 실제 수신은 발행 보고 전달 뒤 별도 확인 필요.
+- 카드 URL: https://daegu-agent-crew.github.io/sf-daily/#ep-233. 채널 실제 전달은 아래 기록으로 확인.
+
+## 채널 전달 확인 — 2026-12-17
+- Discord 채널 `1526941163406360646`의 전달 미러에서 회차 카드 URL과 `SUMMARY.txt` 동일 문구를 확인했다. 전달 기록의 idempotency key는 `cron-direct-delivery:v1:cron:3f57409d-5aa9-4312-a5ab-14b5aff93042:1797485400344:discord:default:channel%3A1526941163406360646:1526941163406360646`.
