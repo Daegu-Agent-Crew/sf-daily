@@ -7,7 +7,7 @@
 - [x] 3쪽 L3: 2열×3행 6칸, 원판 손실·자연광 재촬영·노란 종 소리에 돌아본 단체사진·종과 사진의 환형 여운. 한국어 풍선 판독, 18칸 무음.
 - [x] 1~3쪽과 #195 실제 이미지를 직접 열어 대조: 사람 중심 인물 비례, 깔끔한 2D 선화와 셀 채색, 사진관·인물·의상·종의 연속성. 사실적 질감이나 배경 매체 혼합 없음. 각 1024×1536, 합본 1024×4608, 정확히 18칸. `page-01.png`~`page-03.png`, `scroll.png` 완성.
 - [x] README·index에 실제 만화 근거의 3문장 줄거리, `id="ep-230"` 회차 카드 및 최신 번호 반영.
-- [ ] 커밋·푸시와 Pages 공개 카드 HTTP 200·id·설명·이미지 및 raw PNG HTTP 200 확인.
+- [x] 커밋 `283661653c773de3c795b5e751810199a1a6d67d` 원격 main 푸시. [Pages 배포](https://github.com/Daegu-Agent-Crew/sf-daily/actions/runs/49952863134) 성공. 공개 회차 페이지 HTTP 200 본문에서 `id="ep-230"`, 제목·3문장 줄거리·합본 이미지 참조 및 첫 카드 위치 확인. Pages 합본 PNG와 GitHub raw 합본 PNG 모두 HTTP 200, `image/png`, 7,630,874바이트. Pages PNG 1024×4608. 카드: https://daegu-agent-crew.github.io/sf-daily/#ep-230.
 - [ ] 실제 채널 전달 확인.
 
 초안 `page-01-draft.png`~`page-03-draft.png`도 다음 실행의 수리 근거로 보존한다. 발행 전 미완성 게이트가 남으면 보고하지 않는다.
