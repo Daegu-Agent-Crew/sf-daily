@@ -4,10 +4,10 @@
 - [x] #195 실제 페이지를 모든 Codex 이미지 생성·수정에 시각 참조로 첨부. 2·3쪽은 직전 확정 페이지도 첨부.
 - [x] 1·2·3쪽 각각 정확히 2열×3행 6칸, 한글 대사 판독, 비인물까지 동일한 2D 셀 채색, 주인공의 선택·대가와 마지막 무음 여운을 L3로 시각 검수.
 - [x] 최종 페이지·scroll.png 저장. README·index 카드 설명은 대본과 동일한 5–7문장·380–560자로 작성하고 `ep-234`를 추가.
-- [ ] 커밋·푸시 후 공개 카드 HTTP 200, `ep-234`·설명·이미지 존재와 공개 raw PNG HTTP 200 확인.
+- [x] 커밋·푸시 후 공개 카드 HTTP 200, `ep-234`·설명·이미지 존재와 공개 raw PNG HTTP 200 확인.
 - [ ] 채널 보고 실제 전달 확인.
 
-현재 상태: 1·2·3쪽 초안을 Codex 내장 image_gen으로 생성·저장. 이번 요청에서는 3쪽 초안만 생성했으며, 전체 회차 미발행 상태를 유지한다.
+현재 상태: 3쪽·18칸 및 합본 L3 시각 검수와 공개 카드·이미지 HTTP 검증 완료. 채널 실제 전달은 이 실행의 최종 보고 후 별도 확인 대기. PR 전용 `page-check.yml`은 이번 push에서 실행되지 않아 L2 브라우저 검증은 미수행.
 
 ## 1쪽 초안 확인 — 2026-12-17
 - 파일: `page-01-draft.png` — PNG 1024×1536, 생성 원본과 바이트 일치 확인.
@@ -40,4 +40,10 @@
 - #195 및 1·2·3쪽과 합본 `scroll.png`를 실제 열어 18칸 연속성, 전 페이지의 사람·식물·금속 2D 화풍, 3쪽의 성에 해소와 토마토 덩굴로 묶인 빨간 공구함의 무음 여운 확인.
 - `page-01.png`~`page-03.png` 각각 1024×1536, 합본 1024×4608. `SUMMARY.txt` 6문장·공백 포함 386자. 동일 설명이 README와 index 카드에 들어 있으며 `id="ep-234"`, 최신 #234, 합본 상대경로를 확인.
 
-- 로컬 브라우저 검사 시 `Cannot find module playwright`가 재현됨. `.github/workflows/page-check.yml`은 CI에서 `playwright@1.48.2`를 설치한 뒤 동일 검사를 수행하도록 구성돼 있다. 정적 카드 검사·`git diff --check`는 통과. CI 결과 확인 전 L2 통과 주장 금지.
+- 로컬 브라우저 검사 시 `Cannot find module playwright`가 재현됨. `.github/workflows/page-check.yml`은 CI에서 `playwright@1.48.2`를 설치한 뒤 동일 검사를 수행하도록 구성돼 있다. 정적 카드 검사·`git diff --check`는 통과. 이번 push에는 PR 전용 Page check가 실행되지 않았으므로 L2 통과 주장 금지.
+
+## 공개 검증 — 2026-12-17
+- 본편 커밋 `285a39e` 원격 main 푸시. [Pages 배포](https://github.com/Daegu-Agent-Crew/sf-daily/actions/runs/50004955398) 성공.
+- 공개 페이지 HTTP 200, `id="ep-234"` 1개, `SUMMARY.txt` 386자 설명 정확 일치, 최신 #234, 합본 이미지 참조와 #233 앞 카드 순서 확인.
+- Pages의 세 페이지와 합본, GitHub raw의 세 페이지와 합본 모두 HTTP 200·`image/png`·PNG 시그니처 확인. 합본 7,673,434바이트.
+- 회차 카드: https://daegu-agent-crew.github.io/sf-daily/#ep-234. 채널 전달은 이 실행의 최종 보고 후 다음 실행에서 별도 확인.
