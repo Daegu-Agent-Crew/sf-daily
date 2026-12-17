@@ -7,7 +7,7 @@
 - [x] page-01.png~page-03.png와 scroll.png 완성. 각 1024×1536, 합본 1024×4608.
 - [x] README·index 카드의 7문장·457자 줄거리 일치 및 `id="ep-232"` 확인.
 - [x] 커밋·푸시, 공개 페이지·PNG HTTP 200 및 카드 id·설명·이미지 확인.
-- [ ] 채널 전달 확인.
+- [x] 채널 전달 확인: Discord `#대화분석` 메시지 `1582983105327665264` (2026-12-17 13:49 KST)에 회차 카드 링크와 7문장 줄거리가 실제 도착한 것을 검색으로 확인.
 
 ## 페이지별 시각 근거
 
@@ -28,4 +28,4 @@
 - 본편 커밋 `750b5dabe6178b3d60286cd8e0b4eff4817f1ebf`가 원격 main과 일치. [Pages 배포](https://github.com/Daegu-Agent-Crew/sf-daily/actions/runs/49977877969) 성공.
 - 공개 `https://daegu-agent-crew.github.io/sf-daily/` HTTP 200. 첫 카드 `id="ep-232"` 정확히 1개, 최신 표시 #232, 7문장·457자 설명이 로컬 카드와 정확히 일치, `scroll.png` 이미지 참조 확인.
 - Pages 합본 PNG와 GitHub raw 합본 PNG 각각 HTTP 200, `image/png`, 7,097,997바이트 및 PNG 시그니처 확인.
-- 카드 URL: https://daegu-agent-crew.github.io/sf-daily/#ep-232. 채널 전달 결과는 아직 별도 미확인.
+- 카드 URL: https://daegu-agent-crew.github.io/sf-daily/#ep-232. 채널 전달은 Discord 실제 메시지 `1582983105327665264`로 별도 확인.
