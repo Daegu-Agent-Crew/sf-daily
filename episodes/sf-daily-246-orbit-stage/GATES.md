@@ -1,0 +1,23 @@
+#246 제작 게이트
+
+- 상태: 2026-12-18 초안 제작 진행 중. 대본 및 #195 실제 참조 이미지 확인 완료. 이미지 미생성·미검수·미발행.
+- 분량: 3쪽×6칸=18칸 예정. 1쪽 사고와 시도, 2쪽 통제 실패와 선택, 3쪽 결과와 여운.
+- 스타일 시각 참조: `episodes/sf-daily-195-tachypomp/page-01.png` (각 페이지 생성 호출에 첨부); 2쪽부터 직전 확정 페이지도 첨부.
+- 대조: `SCRIPT.md`의 직전 3편 대비와 캐릭터·배경·정서·해결 방식 차이.
+- 미완성 이유: 실제 페이지 생성·한글 판독·칸수·서사·#195 스타일 대조가 남아 있어 발행 불가.
+- 현재 요청 범위: 내장 image_gen으로 3쪽을 각각 생성하고 실제 이미지 검수, 초안 저장 및 결함 기록. 발행·README·index 갱신 금지.
+- 출력 폴더: `/data/data/com.termux/files/home/tmp/sf-daily/episodes/sf-daily-246-orbit-stage/` (현재 작업 폴더 루트에는 SCRIPT.md가 없고, 이 회차의 CODEX-TASK.md가 사용자 요청과 일치함).
+- 실제 생성 완료 경로: `episodes/sf-daily-246-orbit-stage/page-01-draft.png`, `episodes/sf-daily-246-orbit-stage/page-02-draft.png`.
+- 1쪽 생성: 내장 image_gen 1회. 참조 `episodes/sf-daily-195-tachypomp/page-01.png`. 원본 `/data/data/com.termux/files/home/.codex/generated_images/01a288ee-b63d-7543-937b-eb6ccec12279/exec-4f46e090-bf7f-4d85-882a-06e7ada8817d.png`. 실제 프롬프트 `page-01-prompt.txt`.
+- 1쪽 실제 시각 검수: 2열×3행 6칸, 대본 순서, 5개 대사의 정확한 한국어와 2줄 제한, 5칸 무음 확인. 풍선이 얼굴·손·별·카드를 가리지 않음. 금색 종이별 이탈→발끝→끌림→즉흥 연기의 흐름과 인간 중심 2D 선화/셀 채색 확인. 다음 쪽 연속성 참조로 확정.
+- 1쪽 관찰 사항: 서리의 단발은 부드러운 웨이브 형태로 생성됨. 이후 페이지에서 이 실물 디자인 유지. 현재 재생성이 필요한 뚜렷한 결함은 발견하지 못함. 전체 회차 판정은 2·3쪽 검수 후.
+- 2쪽 생성: 내장 image_gen 별도 1회. 참조 #195 + 실제 시각 검수한 `page-01-draft.png`. 원본 `/data/data/com.termux/files/home/.codex/generated_images/01a288ee-b63d-7543-937b-eb6ccec12279/exec-73904a27-1de7-4be7-97ab-c02431da6717.png`. 실제 프롬프트 `page-02-prompt.txt`.
+- 2쪽 실제 시각 검수: 2열×3행 6칸, 5개 한국어 대사, 5칸 무음 확인. 3칸에서 계획에 대한 주저, 4칸에서 결심과 레버 조작, 거터 뒤 5칸에서 의자·천·금색 별의 부유가 이어짐. 5칸 난간·객석 벨트와 6칸 서리의 허리-난간 연결 안전줄 확인. 캐릭터·도구·극장·밝은 색감의 1쪽 연속성 확인. 다음 쪽 참조로 확정.
+- 2쪽 관찰 사항: 이안 손의 별도 카라비너와 서리에게 이미 연결된 줄이 동시에 보이지만 안전 확보 동작으로 읽힘. 현재 재생성이 필요한 뚜렷한 결함은 발견하지 못함.
+- 3쪽 최초 생성 및 실제 저장: `episodes/sf-daily-246-orbit-stage/page-03-draft.png`. 내장 image_gen 별도 1회, 참조 #195 + 확인된 `page-02-draft.png`. 최초 원본 `/data/data/com.termux/files/home/.codex/generated_images/01a288ee-b63d-7543-937b-eb6ccec12279/exec-57a94e5e-7ee6-48e8-a75c-3defca86bac2.png`; 프롬프트 `page-03-prompt.txt`.
+- 3쪽 최초 시각 검수: 6칸, 4개 대사, 3·6칸 무음, 2칸 카드 찢기와 6칸 금색 별/찢긴 카드의 여운 확인. 단, 4칸 배경 인물·객석이 렌즈 아웃포커싱처럼 흐려 STYLE.md 기준 반려. 5칸 위쪽 파란 옷 관객은 이안의 중복처럼 보일 여지가 있고, 관객용 노란 별은 유일한 금색 별과 구분이 약함.
+- 3쪽 수정 완료: #195·당시 확정 2쪽·3쪽 수정 대상을 첨부해 내장 image_gen 1회 추가. 수정본 원본 `/data/data/com.termux/files/home/.codex/generated_images/01a288ee-b63d-7543-937b-eb6ccec12279/exec-e7f70f61-9a28-487f-a5f8-9824a8e58db9.png`을 `page-03-draft.png`에 저장. `page-03-repair-prompt.txt` 사용. 실제 검수에서 4칸 배경 흐림 제거, 5칸 위쪽 관객의 민트 셔츠 및 관객 종이별의 크림/산호/민트 구분 확인. 대사·카드 찢기·무음·마지막 별과 카드 유지 확인.
+- 최종 교차 대조 추가 발견: #195와 저장된 3쪽을 원본 크기로 연달아 열어 비교하니 1쪽 6칸 배경 관객, 2쪽 3·5·6칸 일부 배경에도 약한 흐림이 남음. 초기 검수에서 놓친 결함으로 기록하며, 1·2쪽의 최종 스타일 판정은 보정 후로 보류.
+- 1쪽 보정 완료: #195 + 1쪽 수정 대상을 첨부해 내장 image_gen 1회 추가. 원본 `/data/data/com.termux/files/home/.codex/generated_images/01a288ee-b63d-7543-937b-eb6ccec12279/exec-897ddc31-a464-4ad2-bf06-4ded40fbc7ff.png`을 `page-01-draft.png`에 저장. `page-01-repair-prompt.txt` 사용. 실제 검수로 배경 흐림 제거, 6칸·대사·무음·인물/도구/동작 유지 확인, 보정본 확정.
+- 진행 지점: 실제 초안 3개 모두 저장됨. 1·3쪽 보정본 확정. 수정된 1쪽·#195·2쪽 수정 대상을 첨부해 `page-02-repair-prompt.txt`로 2쪽 선명화 수정 요청 준비 완료. 2쪽 보정 생성·시각 검수·저장 → 세 쪽 최종 연속성 대조 및 기록 정리가 남음. 이미지 수정은 내장 image_gen만 사용.
+- 남은 작업: page-01-draft.png 생성·저장·시각 검수 → 확인된 1쪽과 #195를 첨부해 page-02-draft.png 생성·검수 → 확인된 2쪽과 #195를 첨부해 page-03-draft.png 생성·검수. 페이지별 2×3 칸수, 정확한 한국어, 무음 칸, 소도구·인물·안전 저중력·선택·마지막 시각 반복을 확인하고 실제 결함 기록. 실용적인 경우 내장 도구로 재시도.
